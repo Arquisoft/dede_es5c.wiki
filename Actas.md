@@ -1,7 +1,7 @@
 # 3/2/2022
-Xurde Garcia Fernández, UO271033
-Natalia Fernández Riego, UO277516
-Lucas Martinez Rego, UO277440
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
 
 Se crearon nuevas etiquetas para organizar los issues [#4](https://github.com/Arquisoft/dede_es5c/issues/4#issuecomment-1029178548), realizado por Natalia y Lucas
 Se crearon las tablas en el apartado projects [#6](https://github.com/Arquisoft/dede_es5c/issues/6#issuecomment-1029202174), realizado por Xurde y Lucas
