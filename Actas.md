@@ -10,3 +10,18 @@ Se actualizó el README [#1](https://github.com/Arquisoft/dede_es5c/issues/1#iss
 Objetivos: Investigar sobre las tecnologías que se van a usar (React, Docker, SOLID,...) y revisar enunciado práctica para prepararse para comenzar el desarollo.
 
 Santiago López Laso, UO277369, abandonó la asignatura y quedamos 3 integrantes.
+
+
+# 11/2/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+
+Se realizó el reparto de la documentación del proyecto, quedando de la siguiente manera:
+-> Puntos 1 al 4: Natalia [#9](https://github.com/Arquisoft/dede_es5c/issues/9#issue-1132915105)
+-> Puntos 5 al 8: Xurde [#8](https://github.com/Arquisoft/dede_es5c/issues/8#issue-1132911087)
+-> Puntos 9 al 12: Lucas [#10](https://github.com/Arquisoft/dede_es5c/issues/10#issue-1132915117)
+
+Se tomaron las decisiones de utilizar como base de datos MongoDB y de la temática decidiendo que está sea sobre una tienda de ropa.
+
+Objetivos para el próximo día: avanzar con la documentación y ver el vídeo de "Pautas para diagramas" [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issue-1132916669)
