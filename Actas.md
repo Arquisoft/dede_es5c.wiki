@@ -25,3 +25,13 @@ Se realizó el reparto de la documentación del proyecto, quedando de la siguien
 Se tomaron las decisiones de utilizar como base de datos MongoDB y de la temática decidiendo que está sea sobre una tienda de ropa.
 
 Objetivos para el próximo día: avanzar con la documentación y ver el vídeo de "Pautas para diagramas" [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issue-1132916669)
+
+
+# 21/2/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+
+Se acordó seguir con la documentación, teniendo que estar preparada para el jueves 24/02/2022.
+Se vió el video del issue y por lo tanto este se cerró [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issuecomment-1046956270)
+Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compensar la falta de miembros en nuestro (y su) equipo.
