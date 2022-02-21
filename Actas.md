@@ -34,4 +34,5 @@ Objetivos para el próximo día: avanzar con la documentación y ver el vídeo d
 
 Se acordó seguir con la documentación, teniendo que estar preparada para el jueves 24/02/2022.
 Se vió el video del issue y por lo tanto este se cerró [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issuecomment-1046956270)
+
 Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compensar la falta de miembros en nuestro (y su) equipo.
