@@ -7,8 +7,8 @@ Se crearon nuevas etiquetas para organizar los issues [#4](https://github.com/Ar
 Se crearon las tablas en el apartado projects [#6](https://github.com/Arquisoft/dede_es5c/issues/6#issuecomment-1029202174), realizado por Xurde y Lucas
 Se actualizó el README [#1](https://github.com/Arquisoft/dede_es5c/issues/1#issuecomment-1029196848)
 
+DECISIONES TOMADAS:
 Objetivos: Investigar sobre las tecnologías que se van a usar (React, Docker, SOLID,...) y revisar enunciado práctica para prepararse para comenzar el desarollo.
-
 Santiago López Laso, UO277369, abandonó la asignatura y quedamos 3 integrantes.
 
 
@@ -22,8 +22,8 @@ Se realizó el reparto de la documentación del proyecto, quedando de la siguien
 -> Puntos 5 al 8: Xurde [#8](https://github.com/Arquisoft/dede_es5c/issues/8#issue-1132911087)
 -> Puntos 9 al 12: Lucas [#10](https://github.com/Arquisoft/dede_es5c/issues/10#issue-1132915117)
 
+DECISIONES TOMADAS:
 Se tomaron las decisiones de utilizar como base de datos MongoDB y de la temática decidiendo que está sea sobre una tienda de ropa.
-
 Objetivos para el próximo día: avanzar con la documentación y ver el vídeo de "Pautas para diagramas" [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issue-1132916669)
 
 
@@ -32,7 +32,30 @@ Objetivos para el próximo día: avanzar con la documentación y ver el vídeo d
 * Natalia Fernández Riego, UO277516
 * Lucas Martinez Rego, UO277440
 
+DECISIONES TOMADAS:
 Se acordó seguir con la documentación, teniendo que estar preparada para el jueves 24/02/2022.
 Se vió el video del issue y por lo tanto este se cerró [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issuecomment-1046956270)
-
 Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compensar la falta de miembros en nuestro (y su) equipo.
+
+
+# 24/02/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+* Enol-Xesús González García, UO263611
+
+Se nos ha juntado con el grupo "deded_es5b" (Paula y Enol-Xesús).
+
+DECISIONES TOMADAS:
+Se ha acordado repartir el trabajo de la siguiente manera (aunque siempre se puede hacer cambios o moverse en ciertas situaciones)
+    -Front: Xurde y Enol-Xesús
+    -Back: Natalia, Paula y Lucas
+Se actualiza la documentación para juntarla con los nuevos integrantes del grupo [#27](https://github.com/Arquisoft/dede_es5c/issues/27#issue-1149056245)
+Se deberá crear la base de datos [#29](https://github.com/Arquisoft/dede_es5c/issues/29#issue-1149059459)
+Empezar a crear una vista privada (Xurde) [#30](https://github.com/Arquisoft/dede_es5c/issues/30#issue-1149064367)
+Empezar a hacer el Loggin
+
+
+
+
