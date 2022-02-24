@@ -7,5 +7,5 @@ Integrantes:
 
 Aplicación de compra descentralizada basada en una tienda de ropa.
 
-
+Las decisiones tomadas se encontrarán en su respectiva acta.
 
