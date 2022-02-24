@@ -1,1 +1,11 @@
-Welcome to the dede_es5c wiki!
+Integrantes:
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Enol Xesús González García
+* Paula Puerta 
+
+Aplicación de compra descentralizada basada en una tienda de ropa.
+
+
+
