@@ -8,6 +8,7 @@ Se crearon las tablas en el apartado projects [#6](https://github.com/Arquisoft/
 Se actualizó el README [#1](https://github.com/Arquisoft/dede_es5c/issues/1#issuecomment-1029196848)
 
 DECISIONES TOMADAS:
+
 Objetivos: Investigar sobre las tecnologías que se van a usar (React, Docker, SOLID,...) y revisar enunciado práctica para prepararse para comenzar el desarollo.
 Santiago López Laso, UO277369, abandonó la asignatura y quedamos 3 integrantes.
 
@@ -23,6 +24,7 @@ Se realizó el reparto de la documentación del proyecto, quedando de la siguien
 -> Puntos 9 al 12: Lucas [#10](https://github.com/Arquisoft/dede_es5c/issues/10#issue-1132915117)
 
 DECISIONES TOMADAS:
+
 Se tomaron las decisiones de utilizar como base de datos MongoDB y de la temática decidiendo que está sea sobre una tienda de ropa.
 Objetivos para el próximo día: avanzar con la documentación y ver el vídeo de "Pautas para diagramas" [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issue-1132916669)
 
@@ -33,6 +35,7 @@ Objetivos para el próximo día: avanzar con la documentación y ver el vídeo d
 * Lucas Martinez Rego, UO277440
 
 DECISIONES TOMADAS:
+
 Se acordó seguir con la documentación, teniendo que estar preparada para el jueves 24/02/2022.
 Se vió el video del issue y por lo tanto este se cerró [#11](https://github.com/Arquisoft/dede_es5c/issues/11#issuecomment-1046956270)
 Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compensar la falta de miembros en nuestro (y su) equipo.
