@@ -52,8 +52,11 @@ Se ha acordado repartir el trabajo de la siguiente manera (aunque siempre se pue
     -Front: Xurde y Enol-Xesús
     -Back: Natalia, Paula y Lucas
 Se actualiza la documentación para juntarla con los nuevos integrantes del grupo [#27](https://github.com/Arquisoft/dede_es5c/issues/27#issue-1149056245)
+
 Se deberá crear la base de datos [#29](https://github.com/Arquisoft/dede_es5c/issues/29#issue-1149059459)
+
 Empezar a crear una vista privada (Xurde) [#30](https://github.com/Arquisoft/dede_es5c/issues/30#issue-1149064367)
+
 Empezar a hacer el Loggin
 
 
