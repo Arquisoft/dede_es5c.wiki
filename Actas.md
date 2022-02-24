@@ -48,6 +48,7 @@ Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compens
 Se nos ha juntado con el grupo "deded_es5b" (Paula y Enol-Xesús).
 
 DECISIONES TOMADAS:
+
 Se ha acordado repartir el trabajo de la siguiente manera (aunque siempre se puede hacer cambios o moverse en ciertas situaciones)
     -Front: Xurde y Enol-Xesús
     -Back: Natalia, Paula y Lucas
