@@ -58,7 +58,7 @@ Se deberá crear la base de datos [#29](https://github.com/Arquisoft/dede_es5c/i
 
 Empezar a crear una vista privada (Xurde) [#30](https://github.com/Arquisoft/dede_es5c/issues/30#issue-1149064367)
 
-Empezar a hacer el Loggin
+Empezar a hacer el Loggin [#31](https://github.com/Arquisoft/dede_es5c/issues/31#issue-1149068030)
 
 
 
