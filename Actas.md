@@ -59,6 +59,8 @@ Se actualiza la documentación para juntarla con los nuevos integrantes del grup
 
 Se deberá crear la base de datos [#29](https://github.com/Arquisoft/dede_es5c/issues/29#issue-1149059459)
 
+Empezar a crear vista de bienvenida (Enol) [#32](https://github.com/Arquisoft/dede_es5c/issues/32#issue-1149068660)
+
 Empezar a crear una vista privada (Xurde) [#30](https://github.com/Arquisoft/dede_es5c/issues/30#issue-1149064367)
 
 Empezar a hacer el Loggin [#31](https://github.com/Arquisoft/dede_es5c/issues/31#issue-1149068030)
