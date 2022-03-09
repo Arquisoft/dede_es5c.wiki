@@ -73,8 +73,9 @@ Empezar a hacer el Loggin [#31](https://github.com/Arquisoft/dede_es5c/issues/31
 * Paula Puerta González, UO243554
 * Enol-Xesús González García, UO263611
 
-Se ha creado una barra de navegación para facilitar el acceso por la página (Xurde) [#35](https://github.com/Arquisoft/dede_es5c/issues/35#issuecomment-1063152895)
+Se han juntado las documentacion de ambos grupos (Paula y Enol) [#27](https://github.com/Arquisoft/dede_es5c/issues/27#issue-1149056245)
 Se ha creado la base de datos de MongoDB (Lucas, Natalia y Paula) [#29](https://github.com/Arquisoft/dede_es5c/issues/29#issuecomment-1062173283)
+Se ha creado una barra de navegación para facilitar el acceso por la página (Xurde) [#35](https://github.com/Arquisoft/dede_es5c/issues/35#issuecomment-1063152895)
 
 DECISIONES TOMADAS:
 
