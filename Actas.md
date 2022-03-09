@@ -66,5 +66,24 @@ Empezar a crear una vista privada (Xurde) [#30](https://github.com/Arquisoft/ded
 Empezar a hacer el Loggin [#31](https://github.com/Arquisoft/dede_es5c/issues/31#issue-1149068030)
 
 
+# 09/03/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+* Enol-Xesús González García, UO263611
+
+Se ha creado una barra de navegación para facilitar el acceso por la página (Xurde) [#35](https://github.com/Arquisoft/dede_es5c/issues/35#issuecomment-1063152895)
+Se ha creado la base de datos de MongoDB (Lucas, Natalia y Paula) [#29](https://github.com/Arquisoft/dede_es5c/issues/29#issuecomment-1062173283)
+
+DECISIONES TOMADAS:
+
+Crear vista de la tienda (Xurde) [#37](https://github.com/Arquisoft/dede_es5c/issues/37#issue-1164214217)
+
+Crear vista de los productos (Enol) [#38](https://github.com/Arquisoft/dede_es5c/issues/38#issue-1164240141)
+
+Crear consultas para la BBDD (Paula, Lucas y Natalia) [#39](https://github.com/Arquisoft/dede_es5c/issues/39#issue-1164240840)
+
+
 
 
