@@ -86,5 +86,11 @@ Crear vista de los productos (Enol) [#38](https://github.com/Arquisoft/dede_es5c
 Crear consultas para la BBDD (Paula, Lucas y Natalia) [#39](https://github.com/Arquisoft/dede_es5c/issues/39#issue-1164240840)
 
 
+# 16/03/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+* Enol-Xesús González García, UO263611
 
-
+Se ha juntado la parte front-end con la de back-end
