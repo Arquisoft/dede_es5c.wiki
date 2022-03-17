@@ -93,4 +93,4 @@ Crear consultas para la BBDD (Paula, Lucas y Natalia) [#39](https://github.com/A
 * Paula Puerta González, UO243554
 * Enol-Xesús González García, UO263611
 
-Se ha juntado la parte front-end con la de back-end
+Se ha juntado la parte front-end con la de back-end [#43](https://github.com/Arquisoft/dede_es5c/issues/43#issue-1170147973)
