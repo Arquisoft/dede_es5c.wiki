@@ -94,3 +94,10 @@ Crear consultas para la BBDD (Paula, Lucas y Natalia) [#39](https://github.com/A
 * Enol-Xesús González García, UO263611
 
 Se ha juntado la parte front-end con la de back-end [#43](https://github.com/Arquisoft/dede_es5c/issues/43#issue-1170147973)
+
+
+# 24/03/2022
+* Xurde Garcia Fernández, UO271033
+* Enol-Xesús González García, UO263611
+
+Intentamos hacer el despliegue tanto en heroku como azure, nos quedamos con azure siguiendo el tutorial de Pablo [#58](https://github.com/Arquisoft/dede_es5c/issues/58#issue-1193547525)
