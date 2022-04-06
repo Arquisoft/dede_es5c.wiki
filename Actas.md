@@ -101,3 +101,17 @@ Se ha juntado la parte front-end con la de back-end [#43](https://github.com/Arq
 * Enol-Xesús González García, UO263611
 
 Intentamos hacer el despliegue tanto en heroku como azure, nos quedamos con azure siguiendo el tutorial de Pablo [#58](https://github.com/Arquisoft/dede_es5c/issues/58#issue-1193547525)
+
+# 06/04/2022
+* Xurde Garcia Fernández, UO271033
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+* Enol-Xesús González García, UO263611
+
+Se han juntado las nuevas implementaciones realizadas por el grupo de back-end y el de front-end (Xurde,Enol) [#61](https://github.com/Arquisoft/dede_es5c/issues/61#issue-1193554039). Se han corregido ciertos conflictos que han aparecido en el proceso de puesta en común de las implementaciones desarrolladas. Se han aclarado 2 bases de datos diferenciadas(Natalia) [#74](https://github.com/Arquisoft/dede_es5c/issues/74#issue-1195212508). Una será usada exclusivamente para la realización de los tests y la otra será la que utilice la aplicación en su normal funcionamiento.
+
+DECISIONES TOMADAS:
+
+Utilizaremos la API Distance Matrix de Google para calcular la distancia a recorrer para entregar el pedido al destinatario (Paula) [#71](https://github.com/Arquisoft/dede_es5c/issues/71#issue-1195144539)
+
