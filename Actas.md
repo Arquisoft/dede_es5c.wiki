@@ -115,3 +115,16 @@ DECISIONES TOMADAS:
 
 Utilizaremos la API Distance Matrix de Google para calcular la distancia a recorrer para entregar el pedido al destinatario (Paula) [#71](https://github.com/Arquisoft/dede_es5c/issues/71#issue-1195144539)
 
+
+
+# 28/04/2022
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+
+Se ha realizado una reunión del equipo de back-end en la que hemos realizado los métodos en PedidoController relativos a la API para calcular el coste del envío. Se ha añadido también una nueva entidad en la base de datos llamada Centro de Distribución, que simulará el centro desde el cual se envía el pedido.
+
+DECISIONES TOMADAS:
+
+Finalmente hemos decidido utilizar la API Mapbox ya que nos han surgido ciertos problemas con la API de Google (Distance Matrix).
+
