@@ -128,3 +128,17 @@ DECISIONES TOMADAS:
 
 Finalmente hemos decidido utilizar la API Mapbox ya que nos han surgido ciertos problemas con la API de Google (Distance Matrix).
 
+
+
+# 02/05/2022
+* Natalia Fernández Riego, UO277516
+* Lucas Martinez Rego, UO277440
+* Paula Puerta González, UO243554
+
+Se ha realizado una reunión del equipo de back-end en la que hemos realizado los tests de carga referentes a la funcionalidad de la aplicación completa hasta el momento: logearse, ver el perfil, añadir al carrito y ver el carrito. 
+Respecto a la reunión anterior, hemos utilizado y ya hemos hecho lo correspondiente al shipping con Mapbox.
+
+DECISIONES TOMADAS:
+
+Realizar tests de carga restantes según se vaya añadiendo funcionalidad.
+
