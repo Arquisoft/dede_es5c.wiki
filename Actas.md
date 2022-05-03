@@ -142,3 +142,10 @@ DECISIONES TOMADAS:
 
 Realizar tests de carga restantes según se vaya añadiendo funcionalidad.
 
+
+
+# 03/05/2022
+* Natalia Fernández Riego, UO277516
+* Xurde Garcia Fernández, UO271033
+
+Se ha realizado una reunión de una persona de back y otra de front para juntar las cuestiones referidad a la generación de pedidos, en concreto, el shipping y la realización de un combobox para mostrar las tallas. Se ha decidido que las tallas sean las mismas para todos los productos: 34, 36, 38, 40, 42, debido a problemas encontrados a la hora de intentar mostrarlas del producto en concreto.
