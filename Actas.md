@@ -48,7 +48,7 @@ Se nos comunicó que nos van a juntar con otro grupo de laboratorio para compens
 * Paula Puerta González, UO243554
 * Enol-Xesús González García, UO263611
 
-Se nos ha juntado con el grupo "deded_es5b" (Paula y Enol-Xesús).
+Se nos ha juntado con el grupo "dede_es5b" (Paula y Enol-Xesús).
 
 DECISIONES TOMADAS:
 
