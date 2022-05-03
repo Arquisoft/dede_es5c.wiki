@@ -154,4 +154,4 @@ DECISIONES TOMADAS:
 - Cambiar imagen del logo, Paula [#125](https://github.com/Arquisoft/dede_es5c/issues/125#issue-1224419107)
 - Añadir más productos a la base, Natalia [#126](https://github.com/Arquisoft/dede_es5c/issues/126#issuecomment-1116473968)
 - Modificar css, todos [#124](https://github.com/Arquisoft/dede_es5c/issues/124#issue-1224418299)
-- Intentar conseguir despliegue, Xurde [#58](https://github.com/Arquisoft/dede_es5c/issues/58#issue-1193547525)
+- Intentar conseguir despliegue, Xurde [#58](https://github.com/Arquisoft/dede_es5c/issues/58#issue-1193547525) y [#117](https://github.com/Arquisoft/dede_es5c/issues/117#issue-1224176373)
