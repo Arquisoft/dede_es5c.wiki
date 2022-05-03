@@ -149,3 +149,9 @@ Realizar tests de carga restantes según se vaya añadiendo funcionalidad.
 * Xurde Garcia Fernández, UO271033
 
 Se ha realizado una reunión de una persona de back y otra de front para juntar las cuestiones referidad a la generación de pedidos, en concreto, el shipping y la realización de un combobox para mostrar las tallas. Se ha decidido que las tallas sean las mismas para todos los productos: 34, 36, 38, 40, 42, debido a problemas encontrados a la hora de intentar mostrarlas del producto en concreto.
+
+DECISIONES TOMADAS:
+- Cambiar imagen del logo, Paula [#125](https://github.com/Arquisoft/dede_es5c/issues/125#issue-1224419107)
+- Añadir más productos a la base, Natalia [#126](https://github.com/Arquisoft/dede_es5c/issues/126#issuecomment-1116473968)
+- Modificar css, todos [#124](https://github.com/Arquisoft/dede_es5c/issues/124#issue-1224418299)
+- Intentar conseguir despliegue, Xurde [#58](https://github.com/Arquisoft/dede_es5c/issues/58#issue-1193547525)
