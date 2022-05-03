@@ -122,11 +122,11 @@ Utilizaremos la API Distance Matrix de Google para calcular la distancia a recor
 * Lucas Martinez Rego, UO277440
 * Paula Puerta González, UO243554
 
-Se ha realizado una reunión del equipo de back-end en la que hemos realizado los métodos en PedidoController relativos a la API para calcular el coste del envío. Se ha añadido también una nueva entidad en la base de datos llamada Centro de Distribución, que simulará el centro desde el cual se envía el pedido.
+Se ha realizado una reunión del equipo de back-end en la que hemos realizado los métodos en PedidoController relativos a la API para calcular el coste del envío. Se ha añadido también una nueva entidad en la base de datos llamada Centro de Distribución, que simulará el centro desde el cual se envía el pedido. [#89](https://github.com/Arquisoft/dede_es5c/issues/89#issue-1217651472)
 
 DECISIONES TOMADAS:
 
-Finalmente hemos decidido utilizar la API Mapbox ya que nos han surgido ciertos problemas con la API de Google (Distance Matrix).
+Finalmente hemos decidido utilizar la API Mapbox ya que nos han surgido ciertos problemas con la API de Google (Distance Matrix). [#30](https://github.com/Arquisoft/dede_es5c/issues/71#issuecomment-1112543343)
 
 
 
@@ -135,12 +135,12 @@ Finalmente hemos decidido utilizar la API Mapbox ya que nos han surgido ciertos 
 * Lucas Martinez Rego, UO277440
 * Paula Puerta González, UO243554
 
-Se ha realizado una reunión del equipo de back-end en la que hemos realizado los tests de carga referentes a la funcionalidad de la aplicación completa hasta el momento: logearse, ver el perfil, añadir al carrito y ver el carrito. 
-Respecto a la reunión anterior, hemos utilizado y ya hemos hecho lo correspondiente al shipping con Mapbox.
+Se ha realizado una reunión del equipo de back-end en la que hemos realizado los tests de carga referentes a la funcionalidad de la aplicación completa hasta el momento: logearse, ver el perfil, añadir al carrito y ver el carrito. [#102](https://github.com/Arquisoft/dede_es5c/issues/102#issue-1223036931)
+Respecto a la reunión anterior, hemos utilizado y ya hemos hecho lo correspondiente al shipping con Mapbox. [#71](https://github.com/Arquisoft/dede_es5c/issues/71#issuecomment-1112543343)
 
 DECISIONES TOMADAS:
 
-Realizar tests de carga restantes según se vaya añadiendo funcionalidad.
+Realizar tests de carga restantes según se vaya añadiendo funcionalidad. [#30](https://github.com/Arquisoft/dede_es5c/issues/130#issue-1224528116)
 
 
 
